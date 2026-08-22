@@ -1,5 +1,5 @@
 if getgenv().ZXNexusLoaded then
-    warn("⚠ ZXNexus is already running!")
+    warn("⚠️ ZXNexus is already running!")
     return
 end
 getgenv().ZXNexusLoaded = true
